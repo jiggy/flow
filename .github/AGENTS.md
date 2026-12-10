@@ -25,7 +25,8 @@ Configure its trusted publisher before publishing qualified release archives thr
 Documentation checks compare PRs with their base and pushes with their previous commit.
 For first pushes and manual runs, use the checked revision's parent instead of a missing or all-zero baseline.
 
-Quick checks verify committed skill references against canonical sources with read-only permissions.
+Quick checks verify committed skill references against canonical sources with read-only permissions, then use the commit-pinned catalog portable-skill validator.
+The optional main-only `notify-skills.yml` calls the catalog notifier without checkout or repository token permissions. Without `SKILLS_DISPATCH_TOKEN`, hourly reconciliation remains available.
 The skill sync workflow updates same-repository pull request branches with generated references and a signed-off commit.
 Only that job receives contents and actions write permissions. It stages only `skills/*/reference/**` and uses a normal push.
 

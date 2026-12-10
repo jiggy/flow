@@ -71,6 +71,10 @@ jobs:
       - run: just test-tooling
       - name: Check skill references against canonical documentation
         run: just check-skills
+      - name: Validate the portable FLOW skill
+        uses: jiggy/skills/.github/actions/validate-skill@587f01d5e6aad28c66b0f9fbd9b5cf2bf965b4d8
+        with:
+          name: flow
   source-tests:
     name: Source and protocol checks
     runs-on: ubuntu-24.04
