@@ -28,7 +28,7 @@ Enable capability compounding through skills that help agents author and review 
 - Edit canonical sources selected by `references.json`, then run `just sync-skills`.
 - Keep repository maintenance instructions here, outside generated reference content.
 - Keep each skill complete and directly installable from the repository.
-- This repository owns the public skill and its reference generation; `jiggy/skills` only mirrors its complete bundle.
+- This repository owns the public skill and its reference generation. `jiggy/skills` only mirrors its complete bundle.
 - Preserve source licenses, notices, and attribution in the installed skill.
 
 ## Work Guidance
